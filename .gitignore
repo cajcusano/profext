@@ -1,0 +1,5 @@
+# Original Anything export (contains env files and dumps; keep out of git)
+*.zip
+node_modules/
+.DS_Store
+.env*

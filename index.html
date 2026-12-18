@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProfExt pest guide</title>
+<meta name="claude:search" content="A home pest-control guide that walks homeowners through a four-step diagnosis (where they live, home type, rooms, signs) and gives tailored results with likely pests and next steps. Includes a knowledge library of guides for mice, rats, ants, spiders and cockroaches covering identification, behavior, treatment, materials and safety. Bold safety-yellow design with a tappable house cross-section, like a pocket exterminator or DIY pest control app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="ProfExt home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="currentColor"/><path d="M8 17 16 9l8 8v7H8z" fill="var(--hero)"/><circle cx="16" cy="19" r="3" fill="currentColor"/></svg>
+      ProfExt
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#diagnose" data-nav="diagnose">Diagnose</a>
+      <a href="#library" data-nav="library">Library</a>
+      <a href="#saved" data-nav="saved">Saved</a>
+      <a href="#about" data-nav="about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="view" tabindex="-1">
+  <section class="hero band"><div class="wrap"><div><h1>Find the pest, find the source, fix it for good.</h1><p class="lead">Loading your guide…</p></div></div></section>
+</main>
+
+<footer class="foot band">
+  <div class="wrap row" style="justify-content:space-between">
+    <p style="margin:0">ProfExt: guidance built on 30 years of professional exterminator experience.</p>
+    <p class="small" style="margin:0;opacity:.8">General guidance, not a substitute for a licensed professional. Always follow product labels.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
